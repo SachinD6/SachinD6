@@ -1,25 +1,25 @@
 # Sachin Chaudhary
 
-Software engineer. I build products people actually use, and the tooling that makes coding agents less annoying.
+I work on phones, backends, and developer tools.
 
-[Portfolio](https://sxch.dev) · [X/Twitter](https://x.com/sxch0) · [LinkedIn](https://linkedin.com/in/sachinxduhan) · [Email](mailto:sachinduhan.work@gmail.com) · [npm](https://www.npmjs.com/~sxch)
+[Portfolio](https://sxch.dev) · [LinkedIn](https://linkedin.com/in/sachinxduhan) · [X](https://x.com/sxch0) · [Email](mailto:sachinduhan.work@gmail.com) · [npm](https://www.npmjs.com/~sxch)
 
 ## Selected work
 
-**[br0x](https://github.com/SachinD6/br0x)**
+**[Orbit](https://github.com/SachinD6/orbit)** · [site](https://sachind6.github.io/orbit/)
 
-A fast browser for Linux. Idle tabs release their web process, ads and trackers are refused before they load, and six search engines switch from the address bar. Rust, GTK4, WebKitGTK.
+Android vault that encrypts photos, videos, and files, then stores them in your own Telegram channel or on the device. No Orbit server and no account. Flutter, SQLCipher, libsodium, TDLib.
 
-**[Pi Harness](https://github.com/SachinD6/pi-resume-harness)** — [npm](https://www.npmjs.com/package/pi-resume-harness) · [pi.dev](https://pi.dev/packages/pi-resume-harness)
+**[Upzo](https://github.com/SachinD6/upzo)**
 
-Resume Claude Code, Cursor, and Codex sessions inside [Pi](https://pi.dev). Searchable picker, strict project-cwd matching, inert handoff. TypeScript, no Python.
+Open-source uptime monitoring and public status pages you can self-host with Docker Compose. Go, Next.js, TimescaleDB, optional NATS JetStream.
 
-**[FresherGo](https://freshergo.com)**
+**[pi-resume-harness](https://github.com/SachinD6/pi-resume-harness)** · [npm](https://www.npmjs.com/package/pi-resume-harness) · [pi.dev](https://pi.dev/packages/pi-resume-harness)
 
-Verified entry-level tech jobs, aggregated from official company career pages and updated daily. Search, saved roles, and weekly alerts.
+Resume a Claude Code, Cursor, Codex, or Grok session inside Pi. The extension reads that tool's local history for the current folder. Nothing leaves the machine.
 
-## Focus
+## Open source
 
-Tools that make other developers' lives easier, and products that hold up under real users. Right now: agent session/context tooling, verified job data at scale, and a memory-light browser for Linux.
+I send fixes to tools I use. Five pull requests are merged in other people's repos, including [dbx](https://github.com/t8y2/dbx/pull/10826) and [Metrolist](https://github.com/MetrolistGroup/Metrolist/pull/5554). The current list is on [sxch.dev/open-source](https://sxch.dev/open-source/).
 
-Based in India. Open to full-time software engineering roles.
+Based in India. Open to remote full-time and contract roles, with US and EU overlap.
